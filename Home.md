@@ -4,7 +4,7 @@ CiviScribe saves your ComfyUI images with the prompts, settings, and model
 resources used to make them. Choose PNG, JPEG, or WebP, save the image, and
 upload it to Civitai when you are ready.
 
-This guide covers CiviScribe **2.0.10**. Start with the quick start, then use
+This guide covers CiviScribe **2.0.11**. Start with the quick start, then use
 the task guides when you need more control.
 
 ## Start here
@@ -22,6 +22,7 @@ the task guides when you need more control.
 | Enable lookup or choose a hashing mode | [Civitai lookup and hashing](https://github.com/chriscollins500/ccollins-civiscribe/wiki/Civitai-lookup-and-hashing) |
 | Assign verified model identities myself | [Manual resource identities](https://github.com/chriscollins500/ccollins-civiscribe/wiki/Manual-resource-identities) |
 | Connect multiple branches or save formats | [Workflow examples](https://github.com/chriscollins500/ccollins-civiscribe/wiki/Workflow-examples) |
+| Automate saves or connect an AI agent | [API and MCP](https://github.com/chriscollins500/ccollins-civiscribe/wiki/API-and-MCP) |
 | Inspect metadata or a JSON sidecar | [Metadata and sidecars](https://github.com/chriscollins500/ccollins-civiscribe/wiki/Metadata-and-sidecars) |
 | Understand what gets shared | [Privacy and saving safety](https://github.com/chriscollins500/ccollins-civiscribe/wiki/Privacy-and-saving-safety) |
 | Fix a problem | [Troubleshooting](https://github.com/chriscollins500/ccollins-civiscribe/wiki/Troubleshooting) |
@@ -43,7 +44,15 @@ For a first save, connect your final `IMAGE`, keep PNG and the default metadata
 settings, and press **Run**. Civitai lookup starts disabled, so ordinary saving
 works offline.
 
-## What changed in 2.0.10
+## What changed in 2.0.11
+
+Applications and AI agents can use native API discovery, read-only metadata
+preflight, and JSON save reports through ComfyUI and the official local MCP.
+The reports describe the files actually saved, including sidecar and metadata
+status. Development dependencies and quality checks have also been refreshed.
+[API and MCP guide](https://github.com/chriscollins500/ccollins-civiscribe/wiki/API-and-MCP)
+
+## Earlier changes in 2.0.10
 
 Model matching now checks the hash algorithm, full digest conflicts, exact
 file, and requested version together. Large workflows avoid unnecessary
